@@ -1,0 +1,11 @@
+木地板 wood_01 至 wood_06
+mikeask, Steps in wood floor
+https://opengameart.org/content/steps-in-wood-floor
+
+硬瓷砖 tile_01 至 tile_08
+craigsmith, R10-05-Footsteps on Hard Tile Floor.wav
+https://freesound.org/people/craigsmith/sounds/480592/
+
+两项来源均标为 CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+处理方式为截取单步、滤波、音量调整、首尾淡化，转为 24 kHz 单声道 PCM WAV。

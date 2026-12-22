@@ -1,0 +1,30 @@
+# Unreal generated files and local state
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/.vs/
+/.idea/
+/.vscode/
+*.sln
+*.slnx
+*.VC.db
+*.suo
+*.user
+*.log
+*.bak
+*.tmp
+*.sav
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+/Content/Developers/
+/Content/Collections/
+/Docs/*
+!/Docs/Credits.csv
+!/Docs/ThirdParty/
+# Audio without recorded redistribution provenance
+/Content/Clinic/Audio/rain.uasset
+/Content/Clinic/Audio/distant_thunder.uasset
